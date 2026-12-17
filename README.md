@@ -1,2 +1,5 @@
-hey guys this is a simple html project made by me.
-<br> This link guides you about your daily gym workout for optimal muscle growth
+# Push · Pull · Leg
+
+A simple guide to a weekly gym workout split.
+
+[Open the website](https://rudra-k18.github.io/html-/)
